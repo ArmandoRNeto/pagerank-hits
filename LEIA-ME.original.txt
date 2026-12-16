@@ -1,0 +1,13 @@
+AV3 - PageRank (Anton & Rorres, Secoes 9.2 e 9.3)
+Codigo do professor traduzido de Scilab para JavaScript.
+
+Para rodar (precisa do Node.js):
+   node questao5.js
+   node questao6.js
+   node questao7.js
+   node questao8.js
+
+Outros exemplos (matrizes do proprio livro):
+   node exemplo1.js     (Exemplo 1 da Secao 9.3 - mesma matriz do codigo do professor)
+   node exercicio2.js   (Exercicio 2 da Secao 9.3)
+   node exemplo3.js     (Exemplo 3 da Secao 9.3 - o resultado bate com a pagina 500)
