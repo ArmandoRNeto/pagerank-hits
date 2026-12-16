@@ -94,9 +94,6 @@ Iterations until convergence for every input:
 
 ## Authors
 
-Group project. Members: <!-- TODO: confirm names and each member's part -->
-
-- Armando Ribeiro
-- …
+Group project by Alexander, Armando Ribeiro, Arthur, Barreto and Miguel. Armando and Miguel led the implementation.
 
 The original algorithm in Scilab was provided by the course professor.
